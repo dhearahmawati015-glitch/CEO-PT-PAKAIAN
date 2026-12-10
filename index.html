@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Profil Elangan, CEO PT Pakaian.">
+<title>PT PAKAIAN | Elangan — CEO</title>
+<style>
+:root{--forest:#203b2e;--deep:#12231a;--gold:#d8b477;--cream:#f7f5ef;--muted:#68756d}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--cream);color:#17211d;line-height:1.65}
+a{text-decoration:none;color:inherit}.container{width:min(1120px,90%);margin:auto}
+header{position:absolute;top:0;left:0;right:0;color:#fff;border-bottom:1px solid #ffffff2b;z-index:5}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.14em}.logo{width:42px;height:42px;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-family:Georgia,serif}
+.brand small{display:block;color:#bdc9c0;font-size:9px;letter-spacing:.2em;font-weight:500}
+.links{display:flex;align-items:center;gap:25px;font-size:13px;color:#e6ebe7}.links a:hover{color:var(--gold)}.links .cta{border:1px solid var(--gold);padding:9px 14px;color:var(--gold)}
+.hero{min-height:700px;padding:145px 0 80px;color:white;background:radial-gradient(circle at 78% 40%,#426451,transparent 32%),linear-gradient(120deg,var(--deep),var(--forest));position:relative;overflow:hidden}
+.hero:after{content:"PAKAIAN";position:absolute;right:-25px;bottom:-35px;font-size:clamp(100px,22vw,300px);font-weight:900;letter-spacing:-.08em;color:#ffffff08}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative;z-index:1}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.kicker:before{content:"";width:34px;height:1px;background:var(--gold)}
+h1{font-size:clamp(42px,5.5vw,70px);line-height:1.06;letter-spacing:-.045em;margin:24px 0;font-weight:650}h1 span{color:var(--gold)}
+.intro{max-width:560px;color:#c7d2ca;font-size:16px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;font-size:13px;font-weight:750;border:1px solid transparent;transition:.2s}
+.primary{background:var(--gold);color:var(--deep)}.primary:hover{background:#edce98;transform:translateY(-2px)}.outline{border-color:#ffffff66;color:white}.outline:hover{border-color:var(--gold);color:var(--gold)}
+.stats{display:flex;gap:26px;margin-top:45px;color:#b7c5bb;font-size:11px}.stats strong{display:block;color:white;font-size:14px}
+.portrait-wrap{min-height:420px;display:flex;align-items:center;justify-content:center;position:relative}.frame{width:min(100%,360px);aspect-ratio:4/5;padding:13px;border:1px solid #d8b477aa}
+.portrait{height:100%;display:grid;place-items:center;text-align:center;background:linear-gradient(145deg,#6a806f,#253e31);position:relative;overflow:hidden}
+.portrait:before,.portrait:after{content:"";position:absolute;aspect-ratio:1;border:1px solid #e5c78c55;border-radius:50%;top:8%;left:50%;transform:translateX(-50%)}.portrait:before{width:72%}.portrait:after{width:55%;top:16%}
+.initial{font:94px/1 Georgia,serif;color:var(--gold);position:relative;z-index:1}.placeholder{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#e0e8e1;margin-top:12px;position:relative;z-index:1}
+.tag{position:absolute;bottom:28px;left:-22px;background:var(--gold);color:var(--deep);padding:13px 18px}.tag strong{display:block;font-size:14px}.tag span{font-size:10px;text-transform:uppercase;letter-spacing:.12em}
+section.content{padding:90px 0}.section-kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#98703a;font-weight:800}
+h2{font-size:clamp(30px,4vw,45px);line-height:1.15;letter-spacing:-.04em;color:var(--forest);margin:12px 0 16px}.section-head{max-width:680px;margin-bottom:40px}.section-head p,.copy{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}.quote{background:var(--forest);color:white;padding:32px;border-top:3px solid var(--gold)}
+.quote-mark{font:44px/1 Georgia,serif;color:var(--gold)}.quote p{font-size:20px;line-height:1.5;margin:8px 0 18px}.quote small{color:#c4d0c6;letter-spacing:.13em;text-transform:uppercase;font-size:10px}
+.copy p+p{margin-top:16px}.copy strong{color:#17211d}.values{background:#e9eee7}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;padding:28px 25px;border:1px solid #dce4da;min-height:205px}
+.number{font-size:11px;color:#a27a3d;letter-spacing:.15em;font-weight:800}.card h3{font-size:19px;color:var(--forest);margin:18px 0 9px}.card p{font-size:14px;color:var(--muted)}
+.vision-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.vision-card{background:var(--forest);padding:35px;color:white}.vision-card.alt{background:#e3e8df;color:var(--forest)}
+.rule{height:2px;width:42px;background:var(--gold);margin-bottom:24px}.vision-card h3{font-size:24px;margin-bottom:12px}.vision-card p{color:#c8d4cb}.vision-card.alt p{color:#68756d}
+.contact{background:var(--deep);color:white;padding:76px 0}.contact-grid{display:flex;align-items:center;justify-content:space-between;gap:30px}.contact h2{color:white}.contact p{color:#c7d2ca;max-width:620px}
+footer{background:#0b1710;color:#aab8ad;padding:24px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-inner strong{color:white;letter-spacing:.12em}
+@media(max-width:760px){nav{height:72px}.links{gap:12px}.links a:not(.cta){display:none}.hero{padding:120px 0 60px;min-height:auto}.hero-grid,.about-grid,.vision-grid{grid-template-columns:1fr;gap:34px}.intro{font-size:15px}.stats{gap:18px;margin-top:34px}.portrait-wrap{min-height:340px}.frame{width:min(82%,320px)}.tag{left:-12px;bottom:20px}section.content{padding:65px 0}.cards{grid-template-columns:1fr}.card{min-height:auto}.contact-grid{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="container"><nav>
+<a class="brand" href="#beranda"><span class="logo">PP</span><span>PT PAKAIAN<small>STYLE WITH PURPOSE</small></span></a>
+<div class="links"><a href="#tentang">Tentang</a><a href="#nilai">Nilai Kami</a><a href="#visi">Visi &amp; Misi</a><a class="cta" href="#kontak">Hubungi Kami</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="beranda"><div class="container hero-grid"><div>
+<div class="kicker">Fashion · Quality · Innovation</div>
+<h1>Membentuk masa depan fashion bersama <span>Elangan.</span></h1>
+<p class="intro">Kepemimpinan yang memadukan kreativitas, kualitas, dan strategi bisnis untuk mengembangkan PT Pakaian menjadi perusahaan apparel yang relevan, tepercaya, dan terus bertumbuh.</p>
+<div class="actions"><a class="btn primary" href="#tentang">Kenali CEO</a><a class="btn outline" href="#visi">Visi Perusahaan</a></div>
+<div class="stats"><div><strong>Kualitas</strong>Dalam setiap detail</div><div><strong>Kreativitas</strong>Ide menjadi karya</div><div><strong>Kolaborasi</strong>Tumbuh bersama</div></div>
+</div><div class="portrait-wrap"><div class="frame"><div class="portrait"><div><div class="initial">E.</div><div class="placeholder">Foto CEO dapat ditambahkan di sini</div></div></div></div><div class="tag"><strong>Elangan</strong><span>Chief Executive Officer</span></div></div></div></section>
+<section class="content" id="tentang"><div class="container"><div class="section-head"><div class="section-kicker">Tentang kepemimpinan</div><h2>Gaya, kualitas, dan tujuan yang jelas.</h2><p>Profil kepemimpinan CEO PT Pakaian dalam mengarahkan pertumbuhan bisnis fashion.</p></div>
+<div class="about-grid"><div class="quote"><div class="quote-mark">“</div><p>Fashion bukan hanya tentang apa yang dikenakan, tetapi juga tentang kualitas, identitas, dan kepercayaan yang dibangun.</p><small>Prinsip PT Pakaian</small></div>
+<div class="copy"><p><strong>Elangan — Chief Executive Officer PT Pakaian</strong></p><p>Sebagai CEO, Elangan memimpin arah strategis perusahaan dengan fokus pada pengembangan produk, standar kualitas, pengalaman pelanggan, dan pertumbuhan bisnis yang berkelanjutan.</p><p>Dengan mendorong kreativitas dan kerja sama tim, PT Pakaian berupaya menghadirkan produk pakaian yang dirancang dengan cermat serta membangun hubungan jangka panjang dengan pelanggan dan mitra.</p></div></div></div></section>
+<section class="content values" id="nilai"><div class="container"><div class="section-head"><div class="section-kicker">Nilai utama</div><h2>Prinsip di balik setiap produk.</h2><p>Nilai yang menjadi dasar dalam merancang, memproduksi, dan melayani pelanggan.</p></div>
+<div class="cards"><article class="card"><div class="number">01 / KUALITAS</div><h3>Detail yang berarti</h3><p>Mengutamakan mutu bahan, ketelitian pengerjaan, dan konsistensi produk.</p></article><article class="card"><div class="number">02 / KREATIVITAS</div><h3>Berani berinovasi</h3><p>Mengembangkan desain dan gagasan yang mengikuti kebutuhan serta perubahan gaya.</p></article><article class="card"><div class="number">03 / KEPERCAYAAN</div><h3>Hubungan jangka panjang</h3><p>Melayani pelanggan dan mitra dengan komunikasi yang baik dan tanggung jawab.</p></article></div></div></section>
+<section class="content" id="visi"><div class="container"><div class="section-head"><div class="section-kicker">Arah perusahaan</div><h2>Visi besar, langkah nyata.</h2><p>Rumusan visi dan misi contoh yang dapat disesuaikan dengan kegiatan usaha PT Pakaian.</p></div>
+<div class="vision-grid"><article class="vision-card"><div class="rule"></div><h3>Visi</h3><p>Menjadi perusahaan pakaian yang tepercaya dan kompetitif dengan mengutamakan kualitas, kreativitas, serta nilai bagi pelanggan.</p></article><article class="vision-card alt"><div class="rule"></div><h3>Misi</h3><p>Menghadirkan produk pakaian berkualitas, mengembangkan desain yang relevan, membangun tim yang profesional, dan menjalankan bisnis secara bertanggung jawab.</p></article></div></div></section>
+<section class="contact" id="kontak"><div class="container contact-grid"><div><div class="kicker">Mari berkolaborasi</div><h2>Wujudkan ide bersama PT Pakaian.</h2><p>Untuk pertanyaan bisnis, peluang kerja sama, atau informasi produk, hubungi perusahaan melalui kontak resmi.</p></div><a class="btn primary" href="mailto:info@ptpakaian.co.id">Hubungi PT Pakaian ↗</a></div></section>
+</main>
+<footer><div class="container footer-inner"><div><strong>PT PAKAIAN</strong> · Elangan, Chief Executive Officer</div><div>© <span id="year">2026</span> PT Pakaian. Hak cipta dilindungi.</div></div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
